@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "European Fuel Price Open Data and API"
+type: dataset
+authors:
+  - name: "Euro Litre"
+    website: "https://eurolitre.eu/"
+version: "2026-12-14"
+date-released: "2026-12-16"
+url: "https://eurolitre.eu/open-data/"
+repository-code: "https://github.com/eurolitre/eurolitre-open-data"
+license: CC-BY-4.0
+keywords:
+  - fuel prices
+  - Europe
+  - petrol
+  - diesel
+  - API
+  - open data
+abstract: "European fuel prices (petrol, diesel and LPG) for 27 EU countries plus the EU average, with tax split, based on the European Commission EU Weekly Oil Bulletin dated 2026-12-14. Published by Euro Litre as open data and a free keyless API under CC BY 4.0."
