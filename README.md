@@ -7,6 +7,10 @@ Euro Litre publishes European fuel prices as open data and a free, keyless API.
 - OpenAPI 3.1 specification: https://eurolitre.eu/open-data/openapi.json (also `openapi.json` in this repository)
 - Current prices CSV: https://eurolitre.eu/wp-json/eurolitre/v1/prices.csv
 - Dataset snapshot in this repository: `fuel-tax-wedge-2026-12-14.csv`
+- Zenodo DOI: https://doi.org/10.5281/zenodo.25306228
+- Kaggle: https://www.kaggle.com/datasets/eurolitre/european-fuel-price-open-data-and-api
+- Hugging Face: https://huggingface.co/datasets/eurolitre/eurolitre-open-data
+- Postman: https://www.postman.com/eurolitre-4364784/euro-litre/overview
 
 ## Dataset
 
@@ -31,7 +35,7 @@ All endpoints are public, read-only GET requests. No API key is required.
 
 ## Citation
 
-Euro Litre, "European Fuel Price Open Data and API", EU Weekly Oil Bulletin dated 2026-12-14, https://eurolitre.eu/open-data/ (accessed 2026-12-16). See `CITATION.cff`.
+Euro Litre, "European Fuel Price Open Data and API", EU Weekly Oil Bulletin dated 2026-12-14, https://eurolitre.eu/open-data/ (accessed 2026-12-16). DOI: 10.5281/zenodo.25306228. See `CITATION.cff`.
 
 ## License and credit
 
